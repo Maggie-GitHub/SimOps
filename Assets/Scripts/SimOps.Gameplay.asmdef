@@ -1,0 +1,8 @@
+{
+    "name": "SimOps.Gameplay",
+    "references": [
+        "SimOps.Core",
+        "Unity.InputSystem"
+    ],
+    "autoReferenced": true
+}

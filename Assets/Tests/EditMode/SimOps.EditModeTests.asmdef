@@ -1,6 +1,10 @@
 {
     "name": "SimOps.EditModeTests",
-    "references": ["SimOps.Core"],
+    "references": [
+        "SimOps.Core",
+        "SimOps.Gameplay",
+        "SimOps.Editor"
+    ],
     "includePlatforms": ["Editor"],
     "optionalUnityReferences": ["TestAssemblies"],
     "autoReferenced": false

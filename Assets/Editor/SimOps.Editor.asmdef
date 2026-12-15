@@ -1,0 +1,6 @@
+{
+    "name": "SimOps.Editor",
+    "references": ["SimOps.Gameplay"],
+    "includePlatforms": ["Editor"],
+    "autoReferenced": true
+}
