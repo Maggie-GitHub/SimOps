@@ -412,8 +412,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7f350caa85277434e805d35fa9503b36, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SimOpsDemo
-  moveSpeed: 5
-  missionDuration: 60
+  moveSpeed: 60
+  missionDuration: 5
 --- !u!4 &2081506976
 Transform:
   m_ObjectHideFlags: 0
