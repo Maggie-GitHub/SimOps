@@ -1,0 +1,9 @@
+{
+    "name": "SimOps.PlayModeTests",
+    "references": [
+        "SimOps.Core",
+        "SimOps.Gameplay"
+    ],
+    "optionalUnityReferences": ["TestAssemblies"],
+    "autoReferenced": false
+}
